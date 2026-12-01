@@ -233,6 +233,28 @@ docker run -p 3000:3000 --env-file .env sartorial-backend
 
 ---
 
+## Pruebas Unitarias e Integración Continua (Jest & GitHub Actions)
+
+El proyecto cuenta con **25 suites de pruebas unitarias (103 tests)** desarrolladas con **Jest** y `@nestjs/testing`, cubriendo todos los servicios de negocio, guards RBAC, estrategia JWT, filtros de excepciones, interceptores, paginación, transacciones de ventas/compras, asesor IA y generación de PDF/Excel.
+
+```bash
+# Ejecutar todas las pruebas unitarias
+npm test
+
+# Ejecutar en modo observación
+npm run test:watch
+
+# Ejecutar con reporte de cobertura
+npm run test:cov
+
+# Ejecutar en modo CI (usado en GitHub Actions)
+npm run test:ci
+```
+
+El flujo de **GitHub Actions** ([.github/workflows/ci.yml](.github/workflows/ci.yml)) se ejecuta automáticamente en cada `push` y `pull_request` hacia `main` o `develop`, validando la instalación limpia (`npm ci`), las pruebas unitarias con cobertura (`npm run test:ci`), la compilación de producción (`npm run build`) y la publicación del reporte de cobertura como artefacto.
+
+---
+
 ## Endpoints Principales y Documentación Swagger
 
 Con el servidor activo, la API y su documentación interactiva quedan disponibles en:
