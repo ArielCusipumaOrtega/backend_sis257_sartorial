@@ -14,6 +14,13 @@
 Servidor **API REST** de **Sartorial Prestige**, diseñado para la administración integral, punto de venta físico (POS), comercio electrónico y asesoría inteligente de una boutique de ropa formal y semiformal ya confeccionada.
 
 > **Repositorio Frontend complementario:** [frontend_sis257_sartorial](https://github.com/ArielCusipumaOrtega/frontend_sis257_sartorial)
+>
+> **Despliegue en Producción (Render):**
+> - **Aplicación Web (Frontend)**: [https://frontend-sis257-sartorial.onrender.com](https://frontend-sis257-sartorial.onrender.com)
+> - **API REST (Backend)**: [https://backend-sis257-sartorial.onrender.com/api/v1](https://backend-sis257-sartorial.onrender.com/api/v1)
+> - **Documentación Swagger**: [https://backend-sis257-sartorial.onrender.com/api/docs](https://backend-sis257-sartorial.onrender.com/api/docs)
+>
+> *(Nota: en el plan gratuito de Render el servidor entra en reposo tras 15 min de inactividad; la primera solicitud puede tardar ~30–50 s en despertar).*
 
 ---
 
